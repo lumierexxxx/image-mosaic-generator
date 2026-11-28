@@ -2,8 +2,6 @@
 
 Lab 1 turned a photo into a mosaic of coloured tiles. Lab 8 profiles that code, makes it faster with NumPy, and splits it into a small package.
 
-**Live demo:** <https://REPLACE-WITH-YOUR-RENDER-URL.onrender.com> (Render free tier, so the first request after it has been idle can take about a minute while it wakes up)
-
 At 512×512 with a 32×32 grid, a mosaic takes about **2 ms**. The loop baseline takes **53 ms** (**~28× faster**), and my vectorized Lab 1 code takes **10 ms** (~5× faster).
 
 ## Installation
